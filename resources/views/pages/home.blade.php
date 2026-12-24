@@ -1,0 +1,32 @@
+<?php
+
+use Livewire\Component;
+
+new class extends Component
+{
+    public int $count = 0;
+
+    /**
+     * Increment the example counter.
+     *
+     * @return void
+     */
+    public function increment(): void
+    {
+        $this->count++;
+    }
+};
+?>
+
+<main class="flex min-h-screen items-center justify-center bg-slate-50 p-6 font-sans text-slate-900">
+    <div class="w-full max-w-lg rounded-xl bg-white p-8 shadow-sm">
+        <h1 class="text-3xl font-semibold">Welcome to mpp</h1>
+        <p class="mt-3 text-slate-600">Your Laravel application is ready with Livewire 4.</p>
+        <div class="mt-6 flex items-center gap-4">
+            <button type="button" wire:click="increment" class="rounded-lg bg-slate-900 px-4 py-2 text-white">
+                Click me
+            </button>
+            <span>Count: {{ $count }}</span>
+        </div>
+    </div>
+</main>
