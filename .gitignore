@@ -11,6 +11,9 @@
 /.nova
 /.phpunit.cache
 /.vscode
+/.venv
+__pycache__/
+*.py[cod]
 /.zed
 /auth.json
 /node_modules

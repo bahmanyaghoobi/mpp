@@ -7,3 +7,29 @@
     --font-sans: 'Instrument Sans', ui-sans-serif, system-ui, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji',
         'Segoe UI Symbol', 'Noto Color Emoji';
 }
+
+@layer components {
+    .auth-label {
+        @apply mb-2 block text-sm font-medium text-slate-700;
+    }
+
+    .auth-input {
+        @apply block w-full rounded-xl border border-slate-200 bg-white px-4 py-3 text-sm text-slate-950 shadow-sm outline-none transition placeholder:text-slate-400 focus:border-indigo-500 focus:ring-4 focus:ring-indigo-100;
+    }
+
+    .auth-input[aria-invalid='true'] {
+        @apply border-rose-400 focus:border-rose-500 focus:ring-rose-100;
+    }
+
+    .auth-link {
+        @apply font-semibold text-indigo-700 underline-offset-4 transition hover:text-indigo-900 hover:underline focus-visible:rounded-sm focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-indigo-600;
+    }
+
+    .auth-error {
+        @apply mt-2 text-sm text-rose-700;
+    }
+
+    .auth-button {
+        @apply flex w-full items-center justify-center gap-3 rounded-xl bg-slate-900 px-4 py-3.5 text-sm font-semibold text-white shadow-lg shadow-slate-900/10 transition hover:bg-indigo-700 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-indigo-600;
+    }
+}
